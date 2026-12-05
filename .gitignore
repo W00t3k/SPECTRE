@@ -13,3 +13,7 @@ loot/
 handshakes/
 .env/spectre_identities.db
 oui.txt
+
+.DS_Store
+*.bak
+*.log
